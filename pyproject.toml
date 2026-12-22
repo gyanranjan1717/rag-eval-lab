@@ -1,0 +1,44 @@
+[project]
+name = "rag-eval-lab"
+version = "0.1.0"
+description = "Hybrid retrieval over the Python PEP corpus with a reproducible evaluation harness"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Vanshaj Kakkar" }]
+dependencies = [
+    "anthropic>=0.40",
+    "fastapi>=0.115",
+    "fastembed>=0.4",
+    "numpy>=1.26",
+    "psycopg[binary]>=3.2",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+rag = "ragevallab.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ragevallab"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

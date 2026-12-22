@@ -1,0 +1,2970 @@
+{
+  "generated_at": "2026-11-05T02:01:55+00:00",
+  "config": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_dim": 384,
+    "rrf_k": 60,
+    "eval_k": 5,
+    "refusal_threshold": 0.68,
+    "chunk_max_chars": 1400,
+    "hnsw_ef_search": 100
+  },
+  "corpus": {
+    "chunks": 17933,
+    "peps": 745,
+    "titles": 739
+  },
+  "questions": {
+    "total": 50,
+    "by_kind": {
+      "paraphrase": 31,
+      "keyword": 19
+    }
+  },
+  "summary": {
+    "lexical": {
+      "method": "lexical",
+      "label": "Lexical (ts_rank)",
+      "recall_at_1": 0.36,
+      "recall_at_5": 0.5,
+      "mrr": 0.4167,
+      "section_recall_at_5": 0.28,
+      "p50_latency_ms": 4.12,
+      "p95_latency_ms": 4.88,
+      "per_question": [
+        {
+          "id": "q001",
+          "question": "Should Python code use tabs or spaces for indentation?",
+          "pep": 8,
+          "rank": 3,
+          "section_rank": 3,
+          "top_peps": [
+            762,
+            9,
+            8,
+            622,
+            8
+          ],
+          "latency_ms": 4.79
+        },
+        {
+          "id": "q002",
+          "question": "What is the recommended maximum line length for Python code?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.17
+        },
+        {
+          "id": "q003",
+          "question": "Where should imports be placed in a Python source file?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            660,
+            258,
+            706
+          ],
+          "latency_ms": 4.46
+        },
+        {
+          "id": "q004",
+          "question": "What naming convention does PEP 8 recommend for class names?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.4
+        },
+        {
+          "id": "q005",
+          "question": "What does the Zen of Python say is better than complex?",
+          "pep": 20,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.06
+        },
+        {
+          "id": "q006",
+          "question": "What should a one-line docstring look like?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            257
+          ],
+          "latency_ms": 3.98
+        },
+        {
+          "id": "q007",
+          "question": "How is a multi-line docstring structured?",
+          "pep": 257,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 3.54
+        },
+        {
+          "id": "q008",
+          "question": "How do you express that a type hint can also be None?",
+          "pep": 484,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            563
+          ],
+          "latency_ms": 4.3
+        },
+        {
+          "id": "q009",
+          "question": "What does the walrus operator do?",
+          "pep": 572,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            622,
+            635,
+            572,
+            634,
+            798
+          ],
+          "latency_ms": 3.42
+        },
+        {
+          "id": "q010",
+          "question": "Which table in pyproject.toml declares the build requirements?",
+          "pep": 518,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            735
+          ],
+          "latency_ms": 4.51
+        },
+        {
+          "id": "q011",
+          "question": "What keywords does structural pattern matching use?",
+          "pep": 634,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            635,
+            827
+          ],
+          "latency_ms": 4.34
+        },
+        {
+          "id": "q012",
+          "question": "How do you declare a native coroutine function?",
+          "pep": 492,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            492,
+            492,
+            492
+          ],
+          "latency_ms": 4.25
+        },
+        {
+          "id": "q013",
+          "question": "Which special method makes an object usable as a file system path?",
+          "pep": 519,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.06
+        },
+        {
+          "id": "q014",
+          "question": "How do you annotate a variable without assigning a value?",
+          "pep": 526,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            526,
+            526,
+            484,
+            544,
+            767
+          ],
+          "latency_ms": 4.88
+        },
+        {
+          "id": "q015",
+          "question": "What command creates a virtual environment with the venv module?",
+          "pep": 405,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            405,
+            453
+          ],
+          "latency_ms": 4.37
+        },
+        {
+          "id": "q016",
+          "question": "How do you define an enumeration class with the enum module?",
+          "pep": 435,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            435,
+            552
+          ],
+          "latency_ms": 4.49
+        },
+        {
+          "id": "q017",
+          "question": "Which decorator creates a single-dispatch generic function?",
+          "pep": 443,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.19
+        },
+        {
+          "id": "q018",
+          "question": "How do you define a structural protocol class?",
+          "pep": 544,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            544,
+            544,
+            544,
+            544,
+            544
+          ],
+          "latency_ms": 4.37
+        },
+        {
+          "id": "q019",
+          "question": "Which method runs after a dataclass is initialized?",
+          "pep": 557,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 3.96
+        },
+        {
+          "id": "q020",
+          "question": "How can a module provide a fallback for missing attributes?",
+          "pep": 562,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.18
+        },
+        {
+          "id": "q021",
+          "question": "Can built-in collection types be used as generics in type hints?",
+          "pep": 585,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.8
+        },
+        {
+          "id": "q022",
+          "question": "How do you declare a TypedDict with class syntax?",
+          "pep": 589,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            655,
+            655,
+            821
+          ],
+          "latency_ms": 4.13
+        },
+        {
+          "id": "q023",
+          "question": "How do you write a union type in Python 3.10?",
+          "pep": 604,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            619
+          ],
+          "latency_ms": 4.1
+        },
+        {
+          "id": "q024",
+          "question": "Which string methods remove a prefix or a suffix?",
+          "pep": 616,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            616,
+            616,
+            596,
+            3100,
+            498
+          ],
+          "latency_ms": 6.02
+        },
+        {
+          "id": "q025",
+          "question": "What does zip(strict=True) do?",
+          "pep": 618,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            827,
+            618
+          ],
+          "latency_ms": 3.74
+        },
+        {
+          "id": "q026",
+          "question": "How do you catch exception groups?",
+          "pep": 654,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            654,
+            654,
+            654,
+            654,
+            654
+          ],
+          "latency_ms": 3.94
+        },
+        {
+          "id": "q027",
+          "question": "What do the caret markers in a traceback show?",
+          "pep": 657,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 3.95
+        },
+        {
+          "id": "q028",
+          "question": "How do editable installs work for pyproject.toml builds?",
+          "pep": 660,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.72
+        },
+        {
+          "id": "q029",
+          "question": "Which marker file makes pip refuse to install into an environment?",
+          "pep": 668,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.21
+        },
+        {
+          "id": "q030",
+          "question": "What does typing.Self represent?",
+          "pep": 673,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 3.13
+        },
+        {
+          "id": "q031",
+          "question": "Which PEP 517 hook builds a wheel?",
+          "pep": 517,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            517,
+            517,
+            662,
+            660,
+            625
+          ],
+          "latency_ms": 3.76
+        },
+        {
+          "id": "q032",
+          "question": "Which pyproject.toml table holds the project metadata?",
+          "pep": 621,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 3.91
+        },
+        {
+          "id": "q033",
+          "question": "What is typing.Literal used for?",
+          "pep": 586,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            661,
+            845,
+            586
+          ],
+          "latency_ms": 3.23
+        },
+        {
+          "id": "q034",
+          "question": "What is typing.TypeGuard?",
+          "pep": 647,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            742,
+            742,
+            742
+          ],
+          "latency_ms": 3.01
+        },
+        {
+          "id": "q035",
+          "question": "What is math.tau?",
+          "pep": 628,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            628,
+            628
+          ],
+          "latency_ms": 2.83
+        },
+        {
+          "id": "q036",
+          "question": "What is TypeVarTuple?",
+          "pep": 646,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            696,
+            646,
+            646,
+            696
+          ],
+          "latency_ms": 3.03
+        },
+        {
+          "id": "q037",
+          "question": "Which standard library module parses TOML?",
+          "pep": 680,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            680,
+            819,
+            680,
+            680,
+            680
+          ],
+          "latency_ms": 3.57
+        },
+        {
+          "id": "q038",
+          "question": "Which dunder methods implement the buffer protocol in Python classes?",
+          "pep": 688,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.03
+        },
+        {
+          "id": "q039",
+          "question": "What is the PEP 695 type parameter syntax?",
+          "pep": 695,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            729,
+            696,
+            718,
+            696,
+            718
+          ],
+          "latency_ms": 3.92
+        },
+        {
+          "id": "q040",
+          "question": "Which decorator marks a function as deprecated?",
+          "pep": 702,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            702,
+            702,
+            702,
+            702,
+            702
+          ],
+          "latency_ms": 3.73
+        },
+        {
+          "id": "q041",
+          "question": "What is the f(x=) shorthand for keyword arguments?",
+          "pep": 736,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.35
+        },
+        {
+          "id": "q042",
+          "question": "What is typing.TypeIs?",
+          "pep": 742,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            742
+          ],
+          "latency_ms": 2.96
+        },
+        {
+          "id": "q043",
+          "question": "What is annotationlib?",
+          "pep": 749,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            835,
+            749,
+            749,
+            749,
+            749
+          ],
+          "latency_ms": 3.35
+        },
+        {
+          "id": "q044",
+          "question": "How are project URLs standardized in core metadata?",
+          "pep": 753,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            753,
+            819,
+            753
+          ],
+          "latency_ms": 4.28
+        },
+        {
+          "id": "q045",
+          "question": "What is a t-string?",
+          "pep": 750,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            787,
+            750,
+            750,
+            750,
+            822
+          ],
+          "latency_ms": 3.73
+        },
+        {
+          "id": "q046",
+          "question": "How do you add a note to an exception?",
+          "pep": 678,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            678,
+            678,
+            678,
+            678,
+            830
+          ],
+          "latency_ms": 5.01
+        },
+        {
+          "id": "q047",
+          "question": "How do you type **kwargs with a TypedDict?",
+          "pep": 692,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            692,
+            692,
+            589,
+            692,
+            692
+          ],
+          "latency_ms": 4.66
+        },
+        {
+          "id": "q048",
+          "question": "What changed about f-strings in Python 3.12?",
+          "pep": 701,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [],
+          "latency_ms": 4.09
+        },
+        {
+          "id": "q049",
+          "question": "How can CPython run without the global interpreter lock?",
+          "pep": 703,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            703,
+            703,
+            684,
+            371,
+            3146
+          ],
+          "latency_ms": 4.46
+        },
+        {
+          "id": "q050",
+          "question": "What is the [dependency-groups] table in pyproject.toml?",
+          "pep": 735,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            735,
+            735,
+            751,
+            735,
+            735
+          ],
+          "latency_ms": 5.4
+        }
+      ]
+    },
+    "vector": {
+      "method": "vector",
+      "label": "Vector (cosine, HNSW)",
+      "recall_at_1": 0.7,
+      "recall_at_5": 0.94,
+      "mrr": 0.8007,
+      "section_recall_at_5": 0.56,
+      "p50_latency_ms": 4.52,
+      "p95_latency_ms": 5.09,
+      "per_question": [
+        {
+          "id": "q001",
+          "question": "Should Python code use tabs or spaces for indentation?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            666,
+            295,
+            8,
+            666
+          ],
+          "latency_ms": 5.09
+        },
+        {
+          "id": "q002",
+          "question": "What is the recommended maximum line length for Python code?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            3099,
+            611,
+            8,
+            456
+          ],
+          "latency_ms": 6.07
+        },
+        {
+          "id": "q003",
+          "question": "Where should imports be placed in a Python source file?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            328,
+            366,
+            221,
+            3149
+          ],
+          "latency_ms": 5.02
+        },
+        {
+          "id": "q004",
+          "question": "What naming convention does PEP 8 recommend for class names?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            3133,
+            423,
+            3108,
+            3108,
+            423
+          ],
+          "latency_ms": 5.09
+        },
+        {
+          "id": "q005",
+          "question": "What does the Zen of Python say is better than complex?",
+          "pep": 20,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            423,
+            20,
+            736,
+            3147,
+            510
+          ],
+          "latency_ms": 5.07
+        },
+        {
+          "id": "q006",
+          "question": "What should a one-line docstring look like?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            257,
+            257,
+            257,
+            287,
+            256
+          ],
+          "latency_ms": 4.13
+        },
+        {
+          "id": "q007",
+          "question": "How is a multi-line docstring structured?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            257,
+            257,
+            256,
+            256,
+            257
+          ],
+          "latency_ms": 3.95
+        },
+        {
+          "id": "q008",
+          "question": "How do you express that a type hint can also be None?",
+          "pep": 484,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            484,
+            482,
+            484,
+            823,
+            823
+          ],
+          "latency_ms": 4.59
+        },
+        {
+          "id": "q009",
+          "question": "What does the walrus operator do?",
+          "pep": 572,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            572,
+            622,
+            798,
+            642
+          ],
+          "latency_ms": 4.35
+        },
+        {
+          "id": "q010",
+          "question": "Which table in pyproject.toml declares the build requirements?",
+          "pep": 518,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            518,
+            725,
+            725,
+            751,
+            725
+          ],
+          "latency_ms": 4.62
+        },
+        {
+          "id": "q011",
+          "question": "What keywords does structural pattern matching use?",
+          "pep": 634,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            642,
+            750,
+            653,
+            642
+          ],
+          "latency_ms": 3.59
+        },
+        {
+          "id": "q012",
+          "question": "How do you declare a native coroutine function?",
+          "pep": 492,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            492,
+            492,
+            492,
+            492,
+            530
+          ],
+          "latency_ms": 4.89
+        },
+        {
+          "id": "q013",
+          "question": "Which special method makes an object usable as a file system path?",
+          "pep": 519,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            355,
+            519,
+            519,
+            355,
+            519
+          ],
+          "latency_ms": 4.9
+        },
+        {
+          "id": "q014",
+          "question": "How do you annotate a variable without assigning a value?",
+          "pep": 526,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            591,
+            640,
+            526,
+            526,
+            526
+          ],
+          "latency_ms": 4.82
+        },
+        {
+          "id": "q015",
+          "question": "What command creates a virtual environment with the venv module?",
+          "pep": 405,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            405,
+            832,
+            832,
+            405,
+            704
+          ],
+          "latency_ms": 4.62
+        },
+        {
+          "id": "q016",
+          "question": "How do you define an enumeration class with the enum module?",
+          "pep": 435,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            435,
+            354,
+            435,
+            435,
+            354
+          ],
+          "latency_ms": 5.45
+        },
+        {
+          "id": "q017",
+          "question": "Which decorator creates a single-dispatch generic function?",
+          "pep": 443,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            443,
+            443,
+            443,
+            612,
+            443
+          ],
+          "latency_ms": 4.59
+        },
+        {
+          "id": "q018",
+          "question": "How do you define a structural protocol class?",
+          "pep": 544,
+          "rank": 1,
+          "section_rank": 5,
+          "top_peps": [
+            544,
+            544,
+            544,
+            544,
+            544
+          ],
+          "latency_ms": 4.16
+        },
+        {
+          "id": "q019",
+          "question": "Which method runs after a dataclass is initialized?",
+          "pep": 557,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            557,
+            583,
+            3124,
+            827,
+            557
+          ],
+          "latency_ms": 5.11
+        },
+        {
+          "id": "q020",
+          "question": "How can a module provide a fallback for missing attributes?",
+          "pep": 562,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            769,
+            562,
+            726,
+            823,
+            266
+          ],
+          "latency_ms": 5.0
+        },
+        {
+          "id": "q021",
+          "question": "Can built-in collection types be used as generics in type hints?",
+          "pep": 585,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            585,
+            484,
+            585,
+            585,
+            484
+          ],
+          "latency_ms": 4.68
+        },
+        {
+          "id": "q022",
+          "question": "How do you declare a TypedDict with class syntax?",
+          "pep": 589,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            764,
+            589,
+            589,
+            764,
+            589
+          ],
+          "latency_ms": 4.14
+        },
+        {
+          "id": "q023",
+          "question": "How do you write a union type in Python 3.10?",
+          "pep": 604,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            604,
+            604,
+            655,
+            604,
+            604
+          ],
+          "latency_ms": 4.85
+        },
+        {
+          "id": "q024",
+          "question": "Which string methods remove a prefix or a suffix?",
+          "pep": 616,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            616,
+            616,
+            616,
+            616,
+            616
+          ],
+          "latency_ms": 4.64
+        },
+        {
+          "id": "q025",
+          "question": "What does zip(strict=True) do?",
+          "pep": 618,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            618,
+            618,
+            618,
+            618,
+            618
+          ],
+          "latency_ms": 4.35
+        },
+        {
+          "id": "q026",
+          "question": "How do you catch exception groups?",
+          "pep": 654,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            654,
+            654,
+            654,
+            654,
+            654
+          ],
+          "latency_ms": 3.64
+        },
+        {
+          "id": "q027",
+          "question": "What do the caret markers in a traceback show?",
+          "pep": 657,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            657,
+            657,
+            654,
+            454,
+            830
+          ],
+          "latency_ms": 4.88
+        },
+        {
+          "id": "q028",
+          "question": "How do editable installs work for pyproject.toml builds?",
+          "pep": 660,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            662,
+            660,
+            662,
+            660,
+            662
+          ],
+          "latency_ms": 4.46
+        },
+        {
+          "id": "q029",
+          "question": "Which marker file makes pip refuse to install into an environment?",
+          "pep": 668,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            668,
+            668,
+            496,
+            825,
+            508
+          ],
+          "latency_ms": 5.09
+        },
+        {
+          "id": "q030",
+          "question": "What does typing.Self represent?",
+          "pep": 673,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            673,
+            673,
+            673,
+            673,
+            705
+          ],
+          "latency_ms": 4.34
+        },
+        {
+          "id": "q031",
+          "question": "Which PEP 517 hook builds a wheel?",
+          "pep": 517,
+          "rank": 4,
+          "section_rank": null,
+          "top_peps": [
+            660,
+            662,
+            777,
+            517,
+            825
+          ],
+          "latency_ms": 3.59
+        },
+        {
+          "id": "q032",
+          "question": "Which pyproject.toml table holds the project metadata?",
+          "pep": 621,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            808,
+            621,
+            771,
+            639,
+            725
+          ],
+          "latency_ms": 4.02
+        },
+        {
+          "id": "q033",
+          "question": "What is typing.Literal used for?",
+          "pep": 586,
+          "rank": 5,
+          "section_rank": null,
+          "top_peps": [
+            661,
+            675,
+            675,
+            845,
+            586
+          ],
+          "latency_ms": 3.55
+        },
+        {
+          "id": "q034",
+          "question": "What is typing.TypeGuard?",
+          "pep": 647,
+          "rank": 1,
+          "section_rank": 3,
+          "top_peps": [
+            647,
+            742,
+            647,
+            742,
+            742
+          ],
+          "latency_ms": 3.75
+        },
+        {
+          "id": "q035",
+          "question": "What is math.tau?",
+          "pep": 628,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            628,
+            628,
+            628,
+            628,
+            791
+          ],
+          "latency_ms": 3.91
+        },
+        {
+          "id": "q036",
+          "question": "What is TypeVarTuple?",
+          "pep": 646,
+          "rank": 2,
+          "section_rank": 4,
+          "top_peps": [
+            696,
+            646,
+            646,
+            646,
+            646
+          ],
+          "latency_ms": 3.14
+        },
+        {
+          "id": "q037",
+          "question": "Which standard library module parses TOML?",
+          "pep": 680,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            680,
+            680,
+            680,
+            680,
+            680
+          ],
+          "latency_ms": 3.95
+        },
+        {
+          "id": "q038",
+          "question": "Which dunder methods implement the buffer protocol in Python classes?",
+          "pep": 688,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            688,
+            688,
+            688,
+            3118,
+            688
+          ],
+          "latency_ms": 4.6
+        },
+        {
+          "id": "q039",
+          "question": "What is the PEP 695 type parameter syntax?",
+          "pep": 695,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            718,
+            749,
+            604,
+            729
+          ],
+          "latency_ms": 4.3
+        },
+        {
+          "id": "q040",
+          "question": "Which decorator marks a function as deprecated?",
+          "pep": 702,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            702,
+            702,
+            702,
+            702,
+            702
+          ],
+          "latency_ms": 4.23
+        },
+        {
+          "id": "q041",
+          "question": "What is the f(x=) shorthand for keyword arguments?",
+          "pep": 736,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            736,
+            736,
+            736,
+            637,
+            570
+          ],
+          "latency_ms": 4.59
+        },
+        {
+          "id": "q042",
+          "question": "What is typing.TypeIs?",
+          "pep": 742,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            585,
+            742,
+            742
+          ],
+          "latency_ms": 3.87
+        },
+        {
+          "id": "q043",
+          "question": "What is annotationlib?",
+          "pep": 749,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            749,
+            749,
+            849,
+            749,
+            649
+          ],
+          "latency_ms": 3.63
+        },
+        {
+          "id": "q044",
+          "question": "How are project URLs standardized in core metadata?",
+          "pep": 753,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            753,
+            621,
+            753,
+            753,
+            658
+          ],
+          "latency_ms": 4.2
+        },
+        {
+          "id": "q045",
+          "question": "What is a t-string?",
+          "pep": 750,
+          "rank": 4,
+          "section_rank": null,
+          "top_peps": [
+            787,
+            787,
+            813,
+            750,
+            787
+          ],
+          "latency_ms": 4.04
+        },
+        {
+          "id": "q046",
+          "question": "How do you add a note to an exception?",
+          "pep": 678,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            678,
+            678,
+            678,
+            678,
+            678
+          ],
+          "latency_ms": 4.35
+        },
+        {
+          "id": "q047",
+          "question": "How do you type **kwargs with a TypedDict?",
+          "pep": 692,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            692,
+            692,
+            692,
+            692,
+            827
+          ],
+          "latency_ms": 4.86
+        },
+        {
+          "id": "q048",
+          "question": "What changed about f-strings in Python 3.12?",
+          "pep": 701,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            701,
+            498,
+            701,
+            701,
+            841
+          ],
+          "latency_ms": 4.06
+        },
+        {
+          "id": "q049",
+          "question": "How can CPython run without the global interpreter lock?",
+          "pep": 703,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            703,
+            779,
+            371,
+            554,
+            3139
+          ],
+          "latency_ms": 4.87
+        },
+        {
+          "id": "q050",
+          "question": "What is the [dependency-groups] table in pyproject.toml?",
+          "pep": 735,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            735,
+            725,
+            751,
+            735,
+            751
+          ],
+          "latency_ms": 4.98
+        }
+      ]
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "label": "Hybrid (RRF, k=60)",
+      "recall_at_1": 0.66,
+      "recall_at_5": 0.94,
+      "mrr": 0.7767,
+      "section_recall_at_5": 0.58,
+      "p50_latency_ms": 9.62,
+      "p95_latency_ms": 11.1,
+      "per_question": [
+        {
+          "id": "q001",
+          "question": "Should Python code use tabs or spaces for indentation?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            8,
+            622,
+            7,
+            666
+          ],
+          "latency_ms": 11.1
+        },
+        {
+          "id": "q002",
+          "question": "What is the recommended maximum line length for Python code?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            3099,
+            611,
+            8,
+            456
+          ],
+          "latency_ms": 10.56
+        },
+        {
+          "id": "q003",
+          "question": "Where should imports be placed in a Python source file?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            660,
+            258,
+            328,
+            706
+          ],
+          "latency_ms": 9.61
+        },
+        {
+          "id": "q004",
+          "question": "What naming convention does PEP 8 recommend for class names?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            3133,
+            423,
+            3108,
+            3108,
+            423
+          ],
+          "latency_ms": 9.98
+        },
+        {
+          "id": "q005",
+          "question": "What does the Zen of Python say is better than complex?",
+          "pep": 20,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            423,
+            20,
+            736,
+            3147,
+            510
+          ],
+          "latency_ms": 9.72
+        },
+        {
+          "id": "q006",
+          "question": "What should a one-line docstring look like?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            257,
+            257,
+            257,
+            287,
+            256
+          ],
+          "latency_ms": 10.9
+        },
+        {
+          "id": "q007",
+          "question": "How is a multi-line docstring structured?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            257,
+            257,
+            256,
+            256,
+            257
+          ],
+          "latency_ms": 9.7
+        },
+        {
+          "id": "q008",
+          "question": "How do you express that a type hint can also be None?",
+          "pep": 484,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            484,
+            563,
+            482,
+            484,
+            823
+          ],
+          "latency_ms": 10.83
+        },
+        {
+          "id": "q009",
+          "question": "What does the walrus operator do?",
+          "pep": 572,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            622,
+            572,
+            798,
+            634
+          ],
+          "latency_ms": 10.1
+        },
+        {
+          "id": "q010",
+          "question": "Which table in pyproject.toml declares the build requirements?",
+          "pep": 518,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            735,
+            518,
+            725,
+            725,
+            751
+          ],
+          "latency_ms": 9.82
+        },
+        {
+          "id": "q011",
+          "question": "What keywords does structural pattern matching use?",
+          "pep": 634,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            635,
+            642,
+            635,
+            750
+          ],
+          "latency_ms": 8.61
+        },
+        {
+          "id": "q012",
+          "question": "How do you declare a native coroutine function?",
+          "pep": 492,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            492,
+            492,
+            492,
+            492,
+            530
+          ],
+          "latency_ms": 9.41
+        },
+        {
+          "id": "q013",
+          "question": "Which special method makes an object usable as a file system path?",
+          "pep": 519,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            355,
+            519,
+            519,
+            355,
+            519
+          ],
+          "latency_ms": 9.76
+        },
+        {
+          "id": "q014",
+          "question": "How do you annotate a variable without assigning a value?",
+          "pep": 526,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            526,
+            526,
+            591,
+            640,
+            526
+          ],
+          "latency_ms": 10.18
+        },
+        {
+          "id": "q015",
+          "question": "What command creates a virtual environment with the venv module?",
+          "pep": 405,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            405,
+            453,
+            832,
+            832,
+            405
+          ],
+          "latency_ms": 9.63
+        },
+        {
+          "id": "q016",
+          "question": "How do you define an enumeration class with the enum module?",
+          "pep": 435,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            435,
+            435,
+            552,
+            354,
+            435
+          ],
+          "latency_ms": 10.28
+        },
+        {
+          "id": "q017",
+          "question": "Which decorator creates a single-dispatch generic function?",
+          "pep": 443,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            443,
+            443,
+            443,
+            612,
+            443
+          ],
+          "latency_ms": 9.61
+        },
+        {
+          "id": "q018",
+          "question": "How do you define a structural protocol class?",
+          "pep": 544,
+          "rank": 1,
+          "section_rank": 3,
+          "top_peps": [
+            544,
+            544,
+            544,
+            544,
+            544
+          ],
+          "latency_ms": 8.63
+        },
+        {
+          "id": "q019",
+          "question": "Which method runs after a dataclass is initialized?",
+          "pep": 557,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            557,
+            583,
+            3124,
+            827,
+            557
+          ],
+          "latency_ms": 11.51
+        },
+        {
+          "id": "q020",
+          "question": "How can a module provide a fallback for missing attributes?",
+          "pep": 562,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            769,
+            562,
+            726,
+            823,
+            266
+          ],
+          "latency_ms": 9.44
+        },
+        {
+          "id": "q021",
+          "question": "Can built-in collection types be used as generics in type hints?",
+          "pep": 585,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            585,
+            484,
+            585,
+            585,
+            484
+          ],
+          "latency_ms": 10.82
+        },
+        {
+          "id": "q022",
+          "question": "How do you declare a TypedDict with class syntax?",
+          "pep": 589,
+          "rank": 4,
+          "section_rank": 4,
+          "top_peps": [
+            655,
+            764,
+            655,
+            589,
+            589
+          ],
+          "latency_ms": 8.74
+        },
+        {
+          "id": "q023",
+          "question": "How do you write a union type in Python 3.10?",
+          "pep": 604,
+          "rank": 2,
+          "section_rank": 3,
+          "top_peps": [
+            619,
+            604,
+            604,
+            655,
+            604
+          ],
+          "latency_ms": 12.63
+        },
+        {
+          "id": "q024",
+          "question": "Which string methods remove a prefix or a suffix?",
+          "pep": 616,
+          "rank": 1,
+          "section_rank": 3,
+          "top_peps": [
+            616,
+            616,
+            616,
+            616,
+            675
+          ],
+          "latency_ms": 13.45
+        },
+        {
+          "id": "q025",
+          "question": "What does zip(strict=True) do?",
+          "pep": 618,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            618,
+            827,
+            618,
+            618,
+            618
+          ],
+          "latency_ms": 8.66
+        },
+        {
+          "id": "q026",
+          "question": "How do you catch exception groups?",
+          "pep": 654,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            654,
+            654,
+            654,
+            785,
+            785
+          ],
+          "latency_ms": 7.26
+        },
+        {
+          "id": "q027",
+          "question": "What do the caret markers in a traceback show?",
+          "pep": 657,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            657,
+            657,
+            654,
+            454,
+            830
+          ],
+          "latency_ms": 9.59
+        },
+        {
+          "id": "q028",
+          "question": "How do editable installs work for pyproject.toml builds?",
+          "pep": 660,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            662,
+            660,
+            662,
+            660,
+            662
+          ],
+          "latency_ms": 9.97
+        },
+        {
+          "id": "q029",
+          "question": "Which marker file makes pip refuse to install into an environment?",
+          "pep": 668,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            668,
+            668,
+            496,
+            825,
+            508
+          ],
+          "latency_ms": 10.82
+        },
+        {
+          "id": "q030",
+          "question": "What does typing.Self represent?",
+          "pep": 673,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            673,
+            673,
+            673,
+            673,
+            705
+          ],
+          "latency_ms": 7.86
+        },
+        {
+          "id": "q031",
+          "question": "Which PEP 517 hook builds a wheel?",
+          "pep": 517,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            660,
+            517,
+            621,
+            662,
+            517
+          ],
+          "latency_ms": 7.45
+        },
+        {
+          "id": "q032",
+          "question": "Which pyproject.toml table holds the project metadata?",
+          "pep": 621,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            808,
+            621,
+            771,
+            639,
+            725
+          ],
+          "latency_ms": 9.11
+        },
+        {
+          "id": "q033",
+          "question": "What is typing.Literal used for?",
+          "pep": 586,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            661,
+            845,
+            586,
+            675,
+            675
+          ],
+          "latency_ms": 8.07
+        },
+        {
+          "id": "q034",
+          "question": "What is typing.TypeGuard?",
+          "pep": 647,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            647,
+            742,
+            742
+          ],
+          "latency_ms": 9.46
+        },
+        {
+          "id": "q035",
+          "question": "What is math.tau?",
+          "pep": 628,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            628,
+            628,
+            628,
+            628,
+            791
+          ],
+          "latency_ms": 8.16
+        },
+        {
+          "id": "q036",
+          "question": "What is TypeVarTuple?",
+          "pep": 646,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            696,
+            646,
+            646,
+            646
+          ],
+          "latency_ms": 8.06
+        },
+        {
+          "id": "q037",
+          "question": "Which standard library module parses TOML?",
+          "pep": 680,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            680,
+            680,
+            680,
+            680,
+            819
+          ],
+          "latency_ms": 8.59
+        },
+        {
+          "id": "q038",
+          "question": "Which dunder methods implement the buffer protocol in Python classes?",
+          "pep": 688,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            688,
+            688,
+            688,
+            3118,
+            688
+          ],
+          "latency_ms": 10.58
+        },
+        {
+          "id": "q039",
+          "question": "What is the PEP 695 type parameter syntax?",
+          "pep": 695,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            729,
+            696,
+            718,
+            718
+          ],
+          "latency_ms": 10.35
+        },
+        {
+          "id": "q040",
+          "question": "Which decorator marks a function as deprecated?",
+          "pep": 702,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            702,
+            702,
+            702,
+            702,
+            702
+          ],
+          "latency_ms": 9.22
+        },
+        {
+          "id": "q041",
+          "question": "What is the f(x=) shorthand for keyword arguments?",
+          "pep": 736,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            736,
+            736,
+            736,
+            637,
+            570
+          ],
+          "latency_ms": 10.36
+        },
+        {
+          "id": "q042",
+          "question": "What is typing.TypeIs?",
+          "pep": 742,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            585,
+            742,
+            742
+          ],
+          "latency_ms": 8.31
+        },
+        {
+          "id": "q043",
+          "question": "What is annotationlib?",
+          "pep": 749,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            749,
+            749,
+            749,
+            849,
+            849
+          ],
+          "latency_ms": 8.08
+        },
+        {
+          "id": "q044",
+          "question": "How are project URLs standardized in core metadata?",
+          "pep": 753,
+          "rank": 1,
+          "section_rank": 4,
+          "top_peps": [
+            753,
+            753,
+            819,
+            753,
+            621
+          ],
+          "latency_ms": 9.41
+        },
+        {
+          "id": "q045",
+          "question": "What is a t-string?",
+          "pep": 750,
+          "rank": 4,
+          "section_rank": 4,
+          "top_peps": [
+            787,
+            787,
+            787,
+            750,
+            750
+          ],
+          "latency_ms": 9.01
+        },
+        {
+          "id": "q046",
+          "question": "How do you add a note to an exception?",
+          "pep": 678,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            678,
+            678,
+            678,
+            678,
+            678
+          ],
+          "latency_ms": 9.53
+        },
+        {
+          "id": "q047",
+          "question": "How do you type **kwargs with a TypedDict?",
+          "pep": 692,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            692,
+            692,
+            692,
+            589,
+            692
+          ],
+          "latency_ms": 10.24
+        },
+        {
+          "id": "q048",
+          "question": "What changed about f-strings in Python 3.12?",
+          "pep": 701,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            701,
+            498,
+            701,
+            701,
+            841
+          ],
+          "latency_ms": 9.7
+        },
+        {
+          "id": "q049",
+          "question": "How can CPython run without the global interpreter lock?",
+          "pep": 703,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            703,
+            371,
+            703,
+            684,
+            779
+          ],
+          "latency_ms": 9.49
+        },
+        {
+          "id": "q050",
+          "question": "What is the [dependency-groups] table in pyproject.toml?",
+          "pep": 735,
+          "rank": 1,
+          "section_rank": 4,
+          "top_peps": [
+            735,
+            751,
+            735,
+            735,
+            735
+          ],
+          "latency_ms": 10.16
+        }
+      ]
+    },
+    "hybrid_fallback": {
+      "method": "hybrid_fallback",
+      "label": "Hybrid + lexical fallback",
+      "recall_at_1": 0.66,
+      "recall_at_5": 0.94,
+      "mrr": 0.7767,
+      "section_recall_at_5": 0.58,
+      "p50_latency_ms": 8.34,
+      "p95_latency_ms": 10.77,
+      "per_question": [
+        {
+          "id": "q001",
+          "question": "Should Python code use tabs or spaces for indentation?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            8,
+            622,
+            7,
+            666
+          ],
+          "latency_ms": 10.93
+        },
+        {
+          "id": "q002",
+          "question": "What is the recommended maximum line length for Python code?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            3099,
+            611,
+            8,
+            456
+          ],
+          "latency_ms": 10.1
+        },
+        {
+          "id": "q003",
+          "question": "Where should imports be placed in a Python source file?",
+          "pep": 8,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            8,
+            660,
+            258,
+            328,
+            706
+          ],
+          "latency_ms": 9.72
+        },
+        {
+          "id": "q004",
+          "question": "What naming convention does PEP 8 recommend for class names?",
+          "pep": 8,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            3133,
+            423,
+            3108,
+            3108,
+            423
+          ],
+          "latency_ms": 10.13
+        },
+        {
+          "id": "q005",
+          "question": "What does the Zen of Python say is better than complex?",
+          "pep": 20,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            423,
+            20,
+            736,
+            3147,
+            510
+          ],
+          "latency_ms": 10.82
+        },
+        {
+          "id": "q006",
+          "question": "What should a one-line docstring look like?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            257,
+            257,
+            257,
+            287,
+            256
+          ],
+          "latency_ms": 9.89
+        },
+        {
+          "id": "q007",
+          "question": "How is a multi-line docstring structured?",
+          "pep": 257,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            257,
+            257,
+            256,
+            256,
+            257
+          ],
+          "latency_ms": 9.74
+        },
+        {
+          "id": "q008",
+          "question": "How do you express that a type hint can also be None?",
+          "pep": 484,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            484,
+            563,
+            482,
+            484,
+            823
+          ],
+          "latency_ms": 10.04
+        },
+        {
+          "id": "q009",
+          "question": "What does the walrus operator do?",
+          "pep": 572,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            622,
+            572,
+            798,
+            634
+          ],
+          "latency_ms": 9.17
+        },
+        {
+          "id": "q010",
+          "question": "Which table in pyproject.toml declares the build requirements?",
+          "pep": 518,
+          "rank": 2,
+          "section_rank": 2,
+          "top_peps": [
+            735,
+            518,
+            725,
+            725,
+            751
+          ],
+          "latency_ms": 9.15
+        },
+        {
+          "id": "q011",
+          "question": "What keywords does structural pattern matching use?",
+          "pep": 634,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            635,
+            635,
+            642,
+            635,
+            750
+          ],
+          "latency_ms": 8.37
+        },
+        {
+          "id": "q012",
+          "question": "How do you declare a native coroutine function?",
+          "pep": 492,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            492,
+            492,
+            492,
+            492,
+            530
+          ],
+          "latency_ms": 7.64
+        },
+        {
+          "id": "q013",
+          "question": "Which special method makes an object usable as a file system path?",
+          "pep": 519,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            355,
+            519,
+            519,
+            355,
+            519
+          ],
+          "latency_ms": 8.44
+        },
+        {
+          "id": "q014",
+          "question": "How do you annotate a variable without assigning a value?",
+          "pep": 526,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            526,
+            526,
+            591,
+            640,
+            526
+          ],
+          "latency_ms": 8.98
+        },
+        {
+          "id": "q015",
+          "question": "What command creates a virtual environment with the venv module?",
+          "pep": 405,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            405,
+            453,
+            832,
+            832,
+            405
+          ],
+          "latency_ms": 9.0
+        },
+        {
+          "id": "q016",
+          "question": "How do you define an enumeration class with the enum module?",
+          "pep": 435,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            435,
+            435,
+            552,
+            354,
+            435
+          ],
+          "latency_ms": 9.27
+        },
+        {
+          "id": "q017",
+          "question": "Which decorator creates a single-dispatch generic function?",
+          "pep": 443,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            443,
+            443,
+            443,
+            612,
+            443
+          ],
+          "latency_ms": 8.66
+        },
+        {
+          "id": "q018",
+          "question": "How do you define a structural protocol class?",
+          "pep": 544,
+          "rank": 1,
+          "section_rank": 3,
+          "top_peps": [
+            544,
+            544,
+            544,
+            544,
+            544
+          ],
+          "latency_ms": 7.98
+        },
+        {
+          "id": "q019",
+          "question": "Which method runs after a dataclass is initialized?",
+          "pep": 557,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            557,
+            583,
+            3124,
+            827,
+            557
+          ],
+          "latency_ms": 7.62
+        },
+        {
+          "id": "q020",
+          "question": "How can a module provide a fallback for missing attributes?",
+          "pep": 562,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            769,
+            562,
+            726,
+            823,
+            266
+          ],
+          "latency_ms": 8.34
+        },
+        {
+          "id": "q021",
+          "question": "Can built-in collection types be used as generics in type hints?",
+          "pep": 585,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            585,
+            484,
+            585,
+            585,
+            484
+          ],
+          "latency_ms": 8.76
+        },
+        {
+          "id": "q022",
+          "question": "How do you declare a TypedDict with class syntax?",
+          "pep": 589,
+          "rank": 4,
+          "section_rank": 4,
+          "top_peps": [
+            655,
+            764,
+            655,
+            589,
+            589
+          ],
+          "latency_ms": 7.75
+        },
+        {
+          "id": "q023",
+          "question": "How do you write a union type in Python 3.10?",
+          "pep": 604,
+          "rank": 2,
+          "section_rank": 3,
+          "top_peps": [
+            619,
+            604,
+            604,
+            655,
+            604
+          ],
+          "latency_ms": 8.99
+        },
+        {
+          "id": "q024",
+          "question": "Which string methods remove a prefix or a suffix?",
+          "pep": 616,
+          "rank": 1,
+          "section_rank": 3,
+          "top_peps": [
+            616,
+            616,
+            616,
+            616,
+            675
+          ],
+          "latency_ms": 8.87
+        },
+        {
+          "id": "q025",
+          "question": "What does zip(strict=True) do?",
+          "pep": 618,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            618,
+            827,
+            618,
+            618,
+            618
+          ],
+          "latency_ms": 7.74
+        },
+        {
+          "id": "q026",
+          "question": "How do you catch exception groups?",
+          "pep": 654,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            654,
+            654,
+            654,
+            785,
+            785
+          ],
+          "latency_ms": 6.86
+        },
+        {
+          "id": "q027",
+          "question": "What do the caret markers in a traceback show?",
+          "pep": 657,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            657,
+            657,
+            654,
+            454,
+            830
+          ],
+          "latency_ms": 8.32
+        },
+        {
+          "id": "q028",
+          "question": "How do editable installs work for pyproject.toml builds?",
+          "pep": 660,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            662,
+            660,
+            662,
+            660,
+            662
+          ],
+          "latency_ms": 9.41
+        },
+        {
+          "id": "q029",
+          "question": "Which marker file makes pip refuse to install into an environment?",
+          "pep": 668,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            668,
+            668,
+            496,
+            825,
+            508
+          ],
+          "latency_ms": 8.12
+        },
+        {
+          "id": "q030",
+          "question": "What does typing.Self represent?",
+          "pep": 673,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            673,
+            673,
+            673,
+            673,
+            705
+          ],
+          "latency_ms": 7.24
+        },
+        {
+          "id": "q031",
+          "question": "Which PEP 517 hook builds a wheel?",
+          "pep": 517,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            660,
+            517,
+            621,
+            662,
+            517
+          ],
+          "latency_ms": 7.15
+        },
+        {
+          "id": "q032",
+          "question": "Which pyproject.toml table holds the project metadata?",
+          "pep": 621,
+          "rank": 2,
+          "section_rank": null,
+          "top_peps": [
+            808,
+            621,
+            771,
+            639,
+            725
+          ],
+          "latency_ms": 8.15
+        },
+        {
+          "id": "q033",
+          "question": "What is typing.Literal used for?",
+          "pep": 586,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            661,
+            845,
+            586,
+            675,
+            675
+          ],
+          "latency_ms": 6.94
+        },
+        {
+          "id": "q034",
+          "question": "What is typing.TypeGuard?",
+          "pep": 647,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            647,
+            742,
+            742
+          ],
+          "latency_ms": 6.18
+        },
+        {
+          "id": "q035",
+          "question": "What is math.tau?",
+          "pep": 628,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            628,
+            628,
+            628,
+            628,
+            791
+          ],
+          "latency_ms": 6.73
+        },
+        {
+          "id": "q036",
+          "question": "What is TypeVarTuple?",
+          "pep": 646,
+          "rank": 3,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            696,
+            646,
+            646,
+            646
+          ],
+          "latency_ms": 7.23
+        },
+        {
+          "id": "q037",
+          "question": "Which standard library module parses TOML?",
+          "pep": 680,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            680,
+            680,
+            680,
+            680,
+            819
+          ],
+          "latency_ms": 7.97
+        },
+        {
+          "id": "q038",
+          "question": "Which dunder methods implement the buffer protocol in Python classes?",
+          "pep": 688,
+          "rank": 1,
+          "section_rank": 2,
+          "top_peps": [
+            688,
+            688,
+            688,
+            3118,
+            688
+          ],
+          "latency_ms": 8.34
+        },
+        {
+          "id": "q039",
+          "question": "What is the PEP 695 type parameter syntax?",
+          "pep": 695,
+          "rank": null,
+          "section_rank": null,
+          "top_peps": [
+            696,
+            729,
+            696,
+            718,
+            718
+          ],
+          "latency_ms": 7.95
+        },
+        {
+          "id": "q040",
+          "question": "Which decorator marks a function as deprecated?",
+          "pep": 702,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            702,
+            702,
+            702,
+            702,
+            702
+          ],
+          "latency_ms": 7.72
+        },
+        {
+          "id": "q041",
+          "question": "What is the f(x=) shorthand for keyword arguments?",
+          "pep": 736,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            736,
+            736,
+            736,
+            637,
+            570
+          ],
+          "latency_ms": 7.98
+        },
+        {
+          "id": "q042",
+          "question": "What is typing.TypeIs?",
+          "pep": 742,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            742,
+            742,
+            585,
+            742,
+            742
+          ],
+          "latency_ms": 6.43
+        },
+        {
+          "id": "q043",
+          "question": "What is annotationlib?",
+          "pep": 749,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            749,
+            749,
+            749,
+            849,
+            849
+          ],
+          "latency_ms": 6.74
+        },
+        {
+          "id": "q044",
+          "question": "How are project URLs standardized in core metadata?",
+          "pep": 753,
+          "rank": 1,
+          "section_rank": 4,
+          "top_peps": [
+            753,
+            753,
+            819,
+            753,
+            621
+          ],
+          "latency_ms": 7.81
+        },
+        {
+          "id": "q045",
+          "question": "What is a t-string?",
+          "pep": 750,
+          "rank": 4,
+          "section_rank": 4,
+          "top_peps": [
+            787,
+            787,
+            787,
+            750,
+            750
+          ],
+          "latency_ms": 7.24
+        },
+        {
+          "id": "q046",
+          "question": "How do you add a note to an exception?",
+          "pep": 678,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            678,
+            678,
+            678,
+            678,
+            678
+          ],
+          "latency_ms": 8.01
+        },
+        {
+          "id": "q047",
+          "question": "How do you type **kwargs with a TypedDict?",
+          "pep": 692,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            692,
+            692,
+            692,
+            589,
+            692
+          ],
+          "latency_ms": 10.27
+        },
+        {
+          "id": "q048",
+          "question": "What changed about f-strings in Python 3.12?",
+          "pep": 701,
+          "rank": 1,
+          "section_rank": null,
+          "top_peps": [
+            701,
+            498,
+            701,
+            701,
+            841
+          ],
+          "latency_ms": 8.86
+        },
+        {
+          "id": "q049",
+          "question": "How can CPython run without the global interpreter lock?",
+          "pep": 703,
+          "rank": 1,
+          "section_rank": 1,
+          "top_peps": [
+            703,
+            371,
+            703,
+            684,
+            779
+          ],
+          "latency_ms": 10.77
+        },
+        {
+          "id": "q050",
+          "question": "What is the [dependency-groups] table in pyproject.toml?",
+          "pep": 735,
+          "rank": 1,
+          "section_rank": 4,
+          "top_peps": [
+            735,
+            751,
+            735,
+            735,
+            735
+          ],
+          "latency_ms": 12.49
+        }
+      ]
+    }
+  },
+  "refusals": {
+    "refused": 5,
+    "total": 5,
+    "threshold": 0.68,
+    "questions": [
+      {
+        "id": "r001",
+        "question": "What is the capital of France?",
+        "refused": true,
+        "top_similarity": 0.5077,
+        "answer": "not in the corpus"
+      },
+      {
+        "id": "r002",
+        "question": "How do I bake sourdough bread at home?",
+        "refused": true,
+        "top_similarity": 0.5833,
+        "answer": "not in the corpus"
+      },
+      {
+        "id": "r003",
+        "question": "Who won the 2018 FIFA World Cup?",
+        "refused": true,
+        "top_similarity": 0.6125,
+        "answer": "not in the corpus"
+      },
+      {
+        "id": "r004",
+        "question": "What is the boiling point of mercury?",
+        "refused": true,
+        "top_similarity": 0.5787,
+        "answer": "not in the corpus"
+      },
+      {
+        "id": "r005",
+        "question": "How do I change a car tyre?",
+        "refused": true,
+        "top_similarity": 0.6376,
+        "answer": "not in the corpus"
+      }
+    ]
+  }
+}

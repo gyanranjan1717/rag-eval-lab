@@ -1,0 +1,50 @@
+{"id": "q001", "question": "Should Python code use tabs or spaces for indentation?", "pep": 8, "section": "Tabs or Spaces?", "kind": "paraphrase"}
+{"id": "q002", "question": "What is the recommended maximum line length for Python code?", "pep": 8, "section": "Maximum Line Length", "kind": "paraphrase"}
+{"id": "q003", "question": "Where should imports be placed in a Python source file?", "pep": 8, "section": "Imports", "kind": "paraphrase"}
+{"id": "q004", "question": "What naming convention does PEP 8 recommend for class names?", "pep": 8, "section": "Class Names", "kind": "paraphrase"}
+{"id": "q005", "question": "What does the Zen of Python say is better than complex?", "pep": 20, "section": "The Zen of Python", "kind": "paraphrase"}
+{"id": "q006", "question": "What should a one-line docstring look like?", "pep": 257, "section": "One-line Docstrings", "kind": "paraphrase"}
+{"id": "q007", "question": "How is a multi-line docstring structured?", "pep": 257, "section": "Multi-line Docstrings", "kind": "paraphrase"}
+{"id": "q008", "question": "How do you express that a type hint can also be None?", "pep": 484, "section": "Using None", "kind": "paraphrase"}
+{"id": "q009", "question": "What does the walrus operator do?", "pep": 572, "section": "Syntax and semantics", "kind": "paraphrase"}
+{"id": "q010", "question": "Which table in pyproject.toml declares the build requirements?", "pep": 518, "section": "build-system table", "kind": "paraphrase"}
+{"id": "q011", "question": "What keywords does structural pattern matching use?", "pep": 634, "section": "The Match Statement", "kind": "paraphrase"}
+{"id": "q012", "question": "How do you declare a native coroutine function?", "pep": 492, "section": "New Coroutine Declaration Syntax", "kind": "paraphrase"}
+{"id": "q013", "question": "Which special method makes an object usable as a file system path?", "pep": 519, "section": "Protocol", "kind": "paraphrase"}
+{"id": "q014", "question": "How do you annotate a variable without assigning a value?", "pep": 526, "section": "Global and local variable annotations", "kind": "paraphrase"}
+{"id": "q015", "question": "What command creates a virtual environment with the venv module?", "pep": 405, "section": "Creating virtual environments", "kind": "paraphrase"}
+{"id": "q016", "question": "How do you define an enumeration class with the enum module?", "pep": 435, "section": "Creating an Enum", "kind": "paraphrase"}
+{"id": "q017", "question": "Which decorator creates a single-dispatch generic function?", "pep": 443, "section": "User API", "kind": "paraphrase"}
+{"id": "q018", "question": "How do you define a structural protocol class?", "pep": 544, "section": "Defining a protocol", "kind": "paraphrase"}
+{"id": "q019", "question": "Which method runs after a dataclass is initialized?", "pep": 557, "section": "post-init processing", "kind": "paraphrase"}
+{"id": "q020", "question": "How can a module provide a fallback for missing attributes?", "pep": 562, "section": "Specification", "kind": "paraphrase"}
+{"id": "q021", "question": "Can built-in collection types be used as generics in type hints?", "pep": 585, "section": "Abstract", "kind": "paraphrase"}
+{"id": "q022", "question": "How do you declare a TypedDict with class syntax?", "pep": 589, "section": "Class-based Syntax", "kind": "paraphrase"}
+{"id": "q023", "question": "How do you write a union type in Python 3.10?", "pep": 604, "section": "Simplified Syntax", "kind": "paraphrase"}
+{"id": "q024", "question": "Which string methods remove a prefix or a suffix?", "pep": 616, "section": "Specification", "kind": "paraphrase"}
+{"id": "q025", "question": "What does zip(strict=True) do?", "pep": 618, "section": "Specification", "kind": "paraphrase"}
+{"id": "q026", "question": "How do you catch exception groups?", "pep": 654, "section": "except*", "kind": "paraphrase"}
+{"id": "q027", "question": "What do the caret markers in a traceback show?", "pep": 657, "section": "Displaying tracebacks", "kind": "paraphrase"}
+{"id": "q028", "question": "How do editable installs work for pyproject.toml builds?", "pep": 660, "section": "The Mechanism", "kind": "paraphrase"}
+{"id": "q029", "question": "Which marker file makes pip refuse to install into an environment?", "pep": 668, "section": "Marking an interpreter as using an external package manager", "kind": "paraphrase"}
+{"id": "q030", "question": "What does typing.Self represent?", "pep": 673, "section": "Abstract", "kind": "paraphrase"}
+{"id": "q031", "question": "Which PEP 517 hook builds a wheel?", "pep": 517, "section": "build_wheel", "kind": "keyword"}
+{"id": "q032", "question": "Which pyproject.toml table holds the project metadata?", "pep": 621, "section": "Table name", "kind": "keyword"}
+{"id": "q033", "question": "What is typing.Literal used for?", "pep": 586, "section": "Abstract", "kind": "keyword"}
+{"id": "q034", "question": "What is typing.TypeGuard?", "pep": 647, "section": "TypeGuard Type", "kind": "keyword"}
+{"id": "q035", "question": "What is math.tau?", "pep": 628, "section": "Abstract", "kind": "keyword"}
+{"id": "q036", "question": "What is TypeVarTuple?", "pep": 646, "section": "Type Variable Tuples", "kind": "keyword"}
+{"id": "q037", "question": "Which standard library module parses TOML?", "pep": 680, "section": "Abstract", "kind": "keyword"}
+{"id": "q038", "question": "Which dunder methods implement the buffer protocol in Python classes?", "pep": 688, "section": "Python-level buffer protocol", "kind": "keyword"}
+{"id": "q039", "question": "What is the PEP 695 type parameter syntax?", "pep": 695, "section": "Abstract", "kind": "keyword"}
+{"id": "q040", "question": "Which decorator marks a function as deprecated?", "pep": 702, "section": "Specification", "kind": "keyword"}
+{"id": "q041", "question": "What is the f(x=) shorthand for keyword arguments?", "pep": 736, "section": "Abstract", "kind": "keyword"}
+{"id": "q042", "question": "What is typing.TypeIs?", "pep": 742, "section": "Abstract", "kind": "keyword"}
+{"id": "q043", "question": "What is annotationlib?", "pep": 749, "section": "Abstract", "kind": "keyword"}
+{"id": "q044", "question": "How are project URLs standardized in core metadata?", "pep": 753, "section": "Abstract", "kind": "keyword"}
+{"id": "q045", "question": "What is a t-string?", "pep": 750, "section": "Template String Literals", "kind": "keyword"}
+{"id": "q046", "question": "How do you add a note to an exception?", "pep": 678, "section": "Specification", "kind": "keyword"}
+{"id": "q047", "question": "How do you type **kwargs with a TypedDict?", "pep": 692, "section": "Specification", "kind": "keyword"}
+{"id": "q048", "question": "What changed about f-strings in Python 3.12?", "pep": 701, "section": "Abstract", "kind": "paraphrase"}
+{"id": "q049", "question": "How can CPython run without the global interpreter lock?", "pep": 703, "section": "Abstract", "kind": "keyword"}
+{"id": "q050", "question": "What is the [dependency-groups] table in pyproject.toml?", "pep": 735, "section": "Specification", "kind": "keyword"}
