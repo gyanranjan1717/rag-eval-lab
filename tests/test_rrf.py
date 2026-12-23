@@ -58,3 +58,14 @@ def test_rrf_is_deterministic_on_ties():
     fused = reciprocal_rank_fusion([first, second])
     assert [chunk.id for chunk in fused] == ["a", "b"]
     assert fused[0].score == pytest.approx(fused[1].score)
+
+
+def test_weighted_rrf_favors_higher_weighted_list():
+    dense = [make_chunk("dense_top"), make_chunk("shared")]
+    sparse = [make_chunk("sparse_top"), make_chunk("shared")]
+    fused = reciprocal_rank_fusion([dense, sparse], k=60, weights=[0.75, 0.25])
+    assert fused[0].id == "shared"
+    assert fused[1].id == "dense_top"
+    assert fused[2].id == "sparse_top"
+    with pytest.raises(ValueError):
+        reciprocal_rank_fusion([dense, sparse], weights=[1.0])
